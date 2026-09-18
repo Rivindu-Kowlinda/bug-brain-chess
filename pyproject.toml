@@ -1,0 +1,67 @@
+[build-system]
+requires = ["setuptools>=75", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bugbrain-chess"
+version = "0.1.0"
+description = "An inspectable chess system driven by fixed MaleCNS v1.0 connectome topology"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Bug Brain Chess contributors" }]
+dependencies = [
+  "aiosqlite>=0.20,<1",
+  "fastapi>=0.115,<1",
+  "numpy>=2.0,<3",
+  "orjson>=3.10,<4",
+  "pyarrow>=17,<22",
+  "pydantic>=2.9,<3",
+  "pydantic-settings>=2.6,<3",
+  "python-chess>=1.999,<2",
+  "torch>=2.4,<3",
+  "uvicorn[standard]>=0.32,<1",
+  "zstandard>=0.23,<1",
+]
+
+[project.optional-dependencies]
+dev = [
+  "httpx>=0.27,<1",
+  "pytest>=8.3,<9",
+  "pytest-asyncio>=0.24,<1",
+  "ruff>=0.8,<1",
+]
+training = [
+  "pandas>=2.2,<3",
+  "scipy>=1.14,<2",
+  "tqdm>=4.67,<5",
+]
+
+[project.scripts]
+bugbrain = "backend.app.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = [
+  "backend*",
+  "brain*",
+  "chess*",
+  "connectome*",
+  "elo*",
+  "encoding*",
+  "evaluation*",
+  "policy*",
+  "training*",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]

@@ -1,0 +1,33 @@
+{
+  "checkpoint_path": null,
+  "connectome": {
+    "dataset": "male-cns:v1.0",
+    "min_confidence": 0.5,
+    "runtime_nodes": 4096,
+    "selection": "traced_soma_weighted_core_with_sensory_ascending_descending_coverage",
+    "edge_weight_transform": "signed_log1p_row_normalized",
+    "steps_per_move": 12,
+    "leak": 0.32,
+    "gain": 0.88,
+    "allow_synthetic": false
+  },
+  "agent": {
+    "seed": 7202026,
+    "search_depth": 2,
+    "top_candidates": 5,
+    "temperature": 0.2,
+    "policy_mix": 0.42,
+    "search_mix": 0.58
+  },
+  "elo": {
+    "initial_provisional_rating": 1200,
+    "k_factor": 32,
+    "provisional_games": 20
+  },
+  "telemetry": {
+    "visualization_hz": 24,
+    "neural_presentation_seconds": 1.8,
+    "max_visual_neurons": 4096,
+    "keyframe_activity": 512
+  }
+}

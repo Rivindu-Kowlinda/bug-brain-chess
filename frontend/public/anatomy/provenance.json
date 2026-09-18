@@ -1,0 +1,34 @@
+{
+  "dataset": "male-cns:v1.0",
+  "license": "CC BY 4.0",
+  "credit": "FlyEM / HHMI Janelia and MaleCNS collaborators",
+  "source_page": "https://male-cns.janelia.org/download/",
+  "coordinate_units": "native 8 nm voxels",
+  "display_only": true,
+  "decimation": "4800 nm spatial vertex clustering; no invented anatomy",
+  "meshes": {
+    "brain": {
+      "source": "https://storage.googleapis.com/flyem-male-cns/rois/brain-shell-v2.2/mesh/brain-shell.ngmesh",
+      "source_sha256": "2384cb173dd5aa928f29b372a6f9f478f8b5b8dfcd4dc863face6e8e7b98e55e",
+      "vertices": 42863,
+      "triangles": 87871,
+      "sha256": "997f24ea4a5222d54786b199d41a2ba95daef6e0866779e456d5fd30d2d9b638"
+    },
+    "cord": {
+      "source": "https://storage.googleapis.com/flyem-male-cns/rois/vnc-shell-v2/mesh/vnc-shell.ngmesh",
+      "source_sha256": "53cc7f8802e8abbc5b41c105a56f7d5c4a5782462536f8efdf80afaa3f44131c",
+      "vertices": 30426,
+      "triangles": 63273,
+      "sha256": "273f3c7812ec7aaa37ce4063908cf0cc1da30864d59f5ae0ed844feb2d9afb9b"
+    }
+  },
+  "brain_context": {
+    "eligible": 124290,
+    "shown": 28000
+  },
+  "cord_context": {
+    "eligible": 15362,
+    "shown": 6000
+  },
+  "annotations_sha256": "2177e246113e4cfbf1e7772ec37c6da1955ff22e8063d0b1f833101f99a9a3b2"
+}
